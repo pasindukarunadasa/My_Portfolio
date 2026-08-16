@@ -116,7 +116,7 @@ Make sure you have [Node.js](https://nodejs.org/) (v18 or higher) and `npm` inst
 - **Email**: [pasindukarunadasa@gmail.com](mailto:pasindukarunadasa@gmail.com)
 - **Phone**: [+94 76 600 3262](tel:0766003262)
 - **GitHub**: [github.com/Pasindukarunadasa](https://github.com/Pasindukarunadasa)
-- **LinkedIn**: [linkedin.com/in/pasindu-maduranga](https://linkedin.com/in/pasindu-maduranga)
+- **LinkedIn**: [linkedin.com/in/pasindu-maduranga-b31634348](https://www.linkedin.com/in/pasindu-maduranga-b31634348)
 
 ---
 

@@ -24,7 +24,7 @@ export const personalDetails = {
   avatarUrl: "/photo.jpeg",
   cvUrl: "/Pasindu_Maduranga_CV.pdf",
   github: "https://github.com/Pasindukarunadasa",
-  linkedin: "https://linkedin.com/in/pasindu-maduranga",
+  linkedin: "https://www.linkedin.com/in/pasindu-maduranga-b31634348",
   languages: [
     { name: "English", level: "Professional Proficiency" },
     { name: "Sinhala", level: "Native Proficiency" }
@@ -95,7 +95,7 @@ export const educationData = [
     period: "2022 - 2024",
     title: "G.C.E. Advanced Level",
     status: "Completed",
-    institution: "High School, Ratnapura Region",
+    institution: "Ratnapura St. Aloysius' College",
     department: "Physical Science / Technology Stream",
     description: "Successfully completed G.C.E. A/L examinations with strong foundation in Mathematics, Physics, and IT concepts.",
     highlights: ["Advanced Mathematics Foundation", "Logical Reasoning", "University Qualification"],
@@ -105,7 +105,7 @@ export const educationData = [
     period: "2021",
     title: "G.C.E. Ordinary Level",
     status: "Completed",
-    institution: "Ratnapura Regional College",
+    institution: "Ratnapura Mihindu College",
     department: "General Education",
     description: "Passed G.C.E. O/L examinations with High Distinctions across Core Subjects, Science, and Information Technology.",
     highlights: ["High Distinction Grades", "Foundation in IT"],
